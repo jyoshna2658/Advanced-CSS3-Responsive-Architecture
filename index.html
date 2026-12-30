@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jyoshna | Front-end developer</title>
+  <meta name="description" content="Portfolio of Jyoshna, a front-end developer building responsive, accessible websites.">
+
+  <!-- Choose the theme before the page paints, so it never flashes the wrong colours -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) {}
+      var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (dark ? "dark" : "light");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Jyoshna
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero-text">
+        <h1>I'm Jyoshna. I build websites that fit every screen.</h1>
+        <p class="lead">Front-end developer working with semantic HTML, modern CSS and JavaScript. I care about clean layouts, fast pages and interfaces everyone can use.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn btn-plain" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <!-- 16 tiles: 8 x 2 on phones, 4 x 4 from tablet up -->
+        <div class="mosaic" aria-hidden="true">
+          <span class="tile quarter c1"></span>
+          <span class="tile disc c2"></span>
+          <span class="tile leaf c3"></span>
+          <span class="tile arcs c4"></span>
+          <span class="tile half c5"></span>
+          <span class="tile arcs c1"></span>
+          <span class="tile quarter c4"></span>
+          <span class="tile tri c2"></span>
+          <span class="tile leaf c2"></span>
+          <span class="tile tri c3"></span>
+          <span class="tile disc c1"></span>
+          <span class="tile quarter c5"></span>
+          <span class="tile arcs c3"></span>
+          <span class="tile quarter c2"></span>
+          <span class="tile half c4"></span>
+          <span class="tile leaf c1"></span>
+        </div>
+        <button class="shuffle" type="button">Turn the tiles</button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-story">
+        <p>I started with a single HTML page and got hooked on making it look right everywhere. Since then I have been learning how layout really works: when Grid is the right tool, when Flexbox is enough, and when the best answer is less code.</p>
+        <p>I like projects where design and engineering meet. I sketch first, build for the smallest screen, then let the layout grow.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Namakkal, India</dd></div>
+        <div><dt>Degree</dt><dd>B.Tech (IT), M. Kumarasamy College of Engineering</dd></div>
+        <div><dt>Looking for</dt><dd>Front-end internships</dd></div>
+      </dl>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills-grid">
+        <article class="skill">
+          <h3>Structure</h3>
+          <ul class="tags">
+            <li>Semantic HTML5</li><li>Forms</li><li>Accessibility</li><li>SEO basics</li>
+          </ul>
+        </article>
+        <article class="skill">
+          <h3>Style</h3>
+          <ul class="tags">
+            <li>CSS Grid</li><li>Flexbox</li><li>Custom properties</li><li>Media queries</li><li>Animation</li>
+          </ul>
+        </article>
+        <article class="skill">
+          <h3>Behaviour</h3>
+          <ul class="tags">
+            <li>JavaScript</li><li>DOM events</li><li>Fetch API</li><li>Local storage</li>
+          </ul>
+        </article>
+        <article class="skill">
+          <h3>Workflow</h3>
+          <ul class="tags">
+            <li>Git</li><li>GitHub</li><li>VS Code</li><li>DevTools</li><li>Figma</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS: replace the text with your own work -->
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project project-featured">
+          <svg class="cover" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-blue" width="400" height="240"/>
+            <circle class="f-sun" cx="270" cy="105" r="66"/>
+            <path class="f-pink" d="M0 150q50-40 100 0t100 0 100 0 100 0v90H0z"/>
+            <path class="f-coral" d="M0 182q50-40 100 0t100 0 100 0 100 0v58H0z"/>
+            <path class="f-ink" d="M0 214q50-40 100 0t100 0 100 0 100 0v26H0z"/>
+          </svg>
+          <div class="project-body">
+            <h3>Weather dashboard</h3>
+            <p>Seven-day forecasts for any city, with a layout that moves from one column to a full dashboard.</p>
+            <ul class="tags"><li>CSS Grid</li><li>Fetch API</li></ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <svg class="cover" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-sun" width="400" height="240"/>
+            <path class="f-ink" d="M70 150h44v90H70z"/>
+            <path class="f-coral" d="M142 100h44v140h-44z"/>
+            <path class="f-blue" d="M214 125h44v115h-44z"/>
+            <path class="f-ink" d="M286 60h44v180h-44z"/>
+          </svg>
+          <div class="project-body">
+            <h3>Budget tracker</h3>
+            <p>Log spending and see where the month went. Data stays in the browser.</p>
+            <ul class="tags"><li>JavaScript</li><li>Local storage</li></ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <svg class="cover" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-coral" width="400" height="240"/>
+            <circle class="f-white" cx="200" cy="120" r="92"/>
+            <circle class="f-pink" cx="200" cy="120" r="66"/>
+            <path class="f-ink" d="M200 54a66 66 0 0 1 0 132z"/>
+            <circle class="f-sun" cx="178" cy="120" r="24"/>
+          </svg>
+          <div class="project-body">
+            <h3>Recipe finder</h3>
+            <p>Search by the ingredients you already have, then filter by cooking time.</p>
+            <ul class="tags"><li>Flexbox</li><li>REST API</li></ul>
+          </div>
+        </article>
+
+        <article class="project project-half">
+          <svg class="cover" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-pink" width="400" height="240"/>
+            <g class="f-ink">
+              <rect x="74" y="52" width="56" height="56" rx="10"/><rect x="206" y="52" width="56" height="56" rx="10"/>
+              <rect x="272" y="52" width="56" height="56" rx="10"/><rect x="74" y="118" width="122" height="56" rx="10"/>
+              <rect x="272" y="118" width="56" height="56" rx="10"/>
+            </g>
+            <rect class="f-coral" x="140" y="52" width="56" height="56" rx="10"/>
+            <rect class="f-blue" x="206" y="118" width="56" height="56" rx="10"/>
+          </svg>
+          <div class="project-body">
+            <h3>Typing speed game</h3>
+            <p>A one-minute typing challenge with live accuracy and a personal best.</p>
+            <ul class="tags"><li>DOM events</li><li>Animation</li></ul>
+          </div>
+        </article>
+
+        <article class="project project-half">
+          <svg class="cover" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-ink" width="400" height="240"/>
+            <g fill="none" stroke-width="14" stroke-linejoin="round">
+              <path class="s-sun" d="M-10 70h130l80 80h210"/>
+              <path class="s-coral" d="M80 260V150l80-80h250"/>
+              <path class="s-pink" d="M-10 190h210l80-80V-10"/>
+            </g>
+            <g class="f-white"><circle cx="140" cy="90" r="13"/><circle cx="280" cy="150" r="13"/><circle cx="280" cy="70" r="13"/><circle cx="80" cy="190" r="13"/></g>
+          </svg>
+          <div class="project-body">
+            <h3>Campus bus map</h3>
+            <p>Routes and timetables for students, designed for one-handed use on a phone.</p>
+            <ul class="tags"><li>SVG</li><li>Mobile-first</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section wrap" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education and training</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026</span>
+          <div><h3>Web development training</h3><p>Semantic HTML, advanced CSS and responsive architecture, finished with this portfolio.</p></div>
+        </li>
+        <li>
+          <div><h3>B.Tech (IT)</h3><p>M. Kumarasamy College of Engineering</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-text">
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <p>Send a message and I'll reply by email.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><a href="https://github.com/your-username">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/your-username">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" data-email="hello@example.com">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field field-wide">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <div class="field-wide form-end">
+            <button class="btn btn-dark" type="submit">Write email</button>
+            <p class="form-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Jyoshna</p>
+      <!-- The layout name is filled in by CSS media queries -->
+      <p class="layout-name">You're viewing the </p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
